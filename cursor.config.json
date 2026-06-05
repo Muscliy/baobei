@@ -1,0 +1,15 @@
+{
+    "projectContext": {
+      "description": "供应商采购报备小程序原型",
+      "keyFolders": [
+        "src/components",  // 存放商品卡片、报备单表单等组件
+        "src/pages",       // 存放登录、预选单、创建报备、列表页面
+        "src/store",      // 存放预选单的全局状态逻辑
+        "src/hooks"       
+      ]
+    },
+    "rules": [
+      "所有 UI 组件必须使用 Tailwind CSS 实现响应式",
+      "页面跳转逻辑需模拟小程序路由"
+    ]
+  }

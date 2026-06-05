@@ -1,0 +1,38 @@
+# --- Python 相关 ---
+venv/
+.venv/
+ENV/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Vue/前端相关 ---
+node_modules/
+dist/
+.nx/
+.cache/
+.npm/
+
+# --- 数据库与本地存储 ---
+*.db
+*.sqlite3
+dump.rdb
+pgdata/
+
+# --- 日志与临时文件 ---
+logs/
+*.log
+tmp/
+.temp/
+.DS_Store
+
+# --- 环境变量（保护隐私） ---
+.env
+.env.local
+.env.*.local
+
+# --- 构建与打包 ---
+build/
+*.egg-info/
